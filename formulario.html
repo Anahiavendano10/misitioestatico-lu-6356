@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMULARIO</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <nav>
+        <div>
+            <a href="#"><img src="https://www.justiciajujuy.gov.ar/wp-content/uploads/elementor/thumbs/roundcube_logo-per0yuvdys7nzd44vdm95njip7apvxomow5drrhpis.png" alt="logo">
+                Poder Judicial de la Provincia de Jujuy
+            </a>
+        </div>
+        <ul>
+            <li>
+                <a href='/index.html'><span>INICIO</span>
+                </a>
+            </li>
+            <li>
+                <a href="/index.html"><span>INSTITUCIONAL</span></a>
+            </li>
+            <li>
+                <a href='/noticias.html'><span>NOTICIAS</span></a>
+            </li>
+            <li>
+                <a href='/blog.html'><span>BLOG</span></a>
+            </li>
+            <li>
+                <a href='/formulario.html'><span>CONTACTO</span></a>
+            </li>
+            
+        </ul>
+    </nav>
+
+    <div class="formulario">
+    <h2>FORMULARIO DE CONTACTO</h2>
+    <form action="">
+        <div class="input">
+            <label for="nombre"><span>*</span> Apellido</label>
+            <input type="text" id="nombre" name="nombre" required>
+        </div>
+        <div class="input">
+            <label for="apellido"><span>*</span> Nombre</label>
+            <input type="text" id="apellido" name="apellido" required>
+        </div>
+        <div class="input">
+            <label for="tipo"><span>*</span> Tipo/Número</label>
+            <div class="tipo">
+                <select name="tipo" id="tipo">
+                    <option value="DNI">DNI</option>
+                    <option value="LE">LE</option>
+                    <option value="LC">LC</option>
+                </select>
+                <input type="text" id="numero" name="numero" required>
+            </div>
+        </div>
+        <div class="input">
+            <label for="fecha-nacimiento"><span>*</span> Fecha de Nacimiento</label>
+            <input type="date" id="fecha-nacimiento" name="fecha-nacimiento" required>
+        </div>
+        <div class="input">
+            <label for="sexo"><span>*</span> Sexo</label>
+            <select name="sexo" id="sexo">
+                <option value="-">.....</option>
+                <option value="M">Masculino</option>
+                <option value="F">Femenino</option>
+                <option value="-">No deseo informar este dato</option>
+            </select>
+        </div>
+        <div class="input">
+            <label for="estado-civil"><span>*</span> Estado Civil</label>
+            <select name="estado-civil" id="estado-civil">
+                <option value="-">.....</option>
+                <option value="S">Soltero/a</option>
+                <option value="C">Casado/a</option>
+                <option value="D">Divorciado/a</option>
+                <option value="V">Viudo/a</option>
+                <option value="-">No deseo informar este dato</option>
+            </select>
+        </div>
+        <div class="input">
+            <label for="cuit"><span>*</span> N° Cuit</label>
+            <input type="text" id="cuit" name="cuit" required>
+        </div>
+        <div class="input">
+            <label for="domicilio"><span>*</span> Domicilio Real</label>
+            <input type="text" id="domicilio" name="domicilio" required>
+        </div>
+        <div class="input">
+            <label for="telefono"><span>*</span> Teléfono</label>
+            <input type="text" id="telefono" name="telefono" required>
+        </div>
+        <div class="input">
+            <label for="ocupacion"><span>*</span> Ocupación</label>
+            <select name="ocupacion" id="ocupacion">
+                <option value="-">.....</option>
+                <option value="E">Empleado/a</option>
+                <option value="I">Independiente</option>
+                <option value="D">Desocupado/a</option>
+                <option value="J">Jubilado/a</option>
+                <option value="E">Estudiante</option>
+            </select>
+        </div>
+        <div class="input">
+            <label for="mp"><span>*</span> Matricula Profesional</label>
+            <input type="text" id="mp" name="mp" required>
+        </div>
+        <div class="input">
+            <label for="domicilio-laboral"><span>*</span> Domicilio Laboral</label>
+            <input type="text" id="domicilio-laboral" name="domicilio-laboral" required>
+        </div>
+        <div class="input">
+            <label for="titulo-1"><span>*</span> Titulo 1</label>
+            <input type="text" id="titulo-1" name="titulo-1" required>
+        </div>
+        <div class="input">
+            <label for="titulo-2"><span>*</span> Titulo 2</label>
+            <input type="text" id="titulo-2" name="titulo-2" required>
+        </div>
+        <button class="btn-contacto">Enviar</button>
+    </form>
+</div>
+   
+    <footer>
+        <div class="contendor">
+                <h3>ENLACES DE INTERES</h3>
+                <ul>
+                    <li><a href="#">Poderes Judiciales</a></li>
+                    <li><a href="#">Provincia de Jujuy</a></li>
+                    <li><a href="#">Nacionales</a></li>
+                    <li><a href="#">Internacionales</a></li>
+            </div>
+            <div>
+                <h3>INFORMACION DE CONTACTO</h3>
+                <ul>
+                    <li>
+                        <img src="images/localizacion.svg" alt="lugar">
+                        <p>Jujuy,Dr.Manuel Belgrano, Argentina</p>
+                    </li>
+                    <li>
+                        <img src="images/llamada.svg" alt="telefono">
+                        <p>388-4587923</p>
+                    </li>
+                    <li>
+                        <img src="images/correo.svg" alt="mail">
+                        <p>prensa@justiciajujuy.gov.ar</p>
+                    </li>
+                </ul>
+        </div>
+    </footer>
+</body>
+</html>
